@@ -1,4 +1,7 @@
 package Model;
 
-public interface Product {
+public class Product {
+    int id;
+    String name;
+    Double price;
 }
